@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAO FOOD - ร้านอาหารออนไลน์</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header>
+        <h1>🍽️ PAO FOOD</h1>
+        <p>อร่อยง่าย ๆ สั่งได้ทุกวัน</p>
+    </header>
+
+    <!-- เมนูนำทาง -->
+    <nav>
+        <a href="#home">หน้าแรก</a>
+        <a href="#menu">เมนูอาหาร</a>
+        <a href="#cart">ตะกร้าสินค้า</a>
+    </nav>
+
+    <!-- หน้าแนะนำร้าน -->
+    <section id="home" class="welcome">
+        <h2>ยินดีต้อนรับสู่ PAO FOOD</h2>
+        <p>เลือกเมนูอาหารที่คุณชื่นชอบได้เลย</p>
+    </section>
+
+    <!-- รายการอาหาร -->
+    <main>
+        <section id="menu">
+            <h2>🍛 เมนูอาหารของเรา</h2>
+
+            <div class="food-container">
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=600" alt="ข้าวกะเพรา">
+                    <h3>ข้าวกะเพราหมู</h3>
+                    <p>ราคา 50 บาท</p>
+                    <button class="add-to-cart"
+                        data-id="1" data-name="ข้าวกะเพราหมู" data-price="50">
+                        เพิ่มลงตะกร้า
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600" alt="ข้าวผัด">
+                    <h3>ข้าวผัดไก่</h3>
+                    <p>ราคา 45 บาท</p>
+                    <button class="add-to-cart"
+                        data-id="2" data-name="ข้าวผัดไก่" data-price="45">
+                        เพิ่มลงตะกร้า
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?w=600" alt="ไข่เจียว">
+                    <h3>ข้าวไข่เจียว</h3>
+                    <p>ราคา 35 บาท</p>
+                    <button class="add-to-cart"
+                        data-id="3" data-name="ข้าวไข่เจียว" data-price="35">
+                        เพิ่มลงตะกร้า
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1559314809-0d155014e29e?w=600" alt="ผัดไทย">
+                    <h3>ผัดไทย</h3>
+                    <p>ราคา 50 บาท</p>
+                    <button class="add-to-cart"
+                        data-id="4" data-name="ผัดไทย" data-price="50">
+                        เพิ่มลงตะกร้า
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ตะกร้าสินค้า -->
+        <section id="cart" class="cart">
+            <h2>🛒 ตะกร้าสินค้า</h2>
+            <div id="cart-items">
+                <p>ยังไม่มีสินค้าในตะกร้า</p>
+            </div>
+
+            <h3>ราคารวม: <span id="total">0</span> บาท</h3>
+            <button id="checkout">ยืนยันการสั่งซื้อ</button>
+        </section>
+    </main>
+
+    <!-- ท้ายเว็บไซต์ -->
+    <footer>
+        <p>© 2026 PAO FOOD Ordering Website</p>
+        <p>พัฒนาโดยนักเรียน 2 คน</p>
+    </footer>
+
+</body>
+</html>
